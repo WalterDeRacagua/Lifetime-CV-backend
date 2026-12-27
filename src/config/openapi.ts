@@ -33,7 +33,8 @@ export const openApiDocument: JsonObject = {
   components: { securitySchemes: { bearerAuth: { type: 'http', scheme: 'bearer', bearerFormat: 'JWT' } } },
   paths: {
     '/auth/login': { post: operation('Auth', 'Log in', false, jsonBody({ email: 'you@example.com', password: '...' })) },
-    '/auth/refresh': { post: operation('Auth', 'New access token', false, jsonBody({ refreshToken: '...' })) },
+    '/auth/refresh': { post: operation('Auth', 'New access token, using the session cookie') },
+    '/auth/logout': { post: operation('Auth', 'Close the session') },
     '/auth/me': { get: operation('Auth', 'Current user', true) },
     '/profile': {
       get: operation('Profile', 'Get the profile'),

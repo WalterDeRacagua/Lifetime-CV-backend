@@ -25,7 +25,7 @@ Todas empiezan por `/api/v1`. Leer es público; escribir exige sesión.
 
 | Ruta | Qué hace |
 | --- | --- |
-| `POST /auth/login`, `POST /auth/refresh`, `GET /auth/me` | Sesión: token de 15 minutos y renovación de 7 días |
+| `POST /auth/login`, `/auth/refresh`, `/auth/logout`, `GET /auth/me` | Sesión de 7 días en una cookie `HttpOnly`, con tokens de acceso de 15 minutos |
 | `GET, PUT /profile` | Perfil |
 | `/experiences`, `/projects`, `/skills`, `/education` | Listar, crear, editar, borrar y ordenar (`PUT /…/order`) |
 | `GET /projects/all` | Proyectos con borradores (privado) |
@@ -37,7 +37,10 @@ Todas empiezan por `/api/v1`. Leer es público; escribir exige sesión.
 
 ## En producción
 
-- `JWT_SECRET` y `JWT_REFRESH_SECRET` son obligatorios: sin ellos la API no arranca.
+- Pon `NODE_ENV=production`. `JWT_SECRET` (32 caracteres o más) y `DB_PASSWORD` son obligatorios: sin ellos la API no arranca.
+- La web y la API tienen que compartir dominio, por ejemplo `midominio.com` y `api.midominio.com`, y usar HTTPS. Si no, el navegador no envía la cookie de sesión.
+- Los mensajes de contacto se borran a los 12 meses. Los que hayan llegado también por correo, bórralos tú.
+- El registro de peticiones no guarda la IP. Comprueba qué guarda tu proveedor de alojamiento.
 - Con `SMTP_HOST` y `CONTACT_NOTIFY_TO`, cada mensaje llega también por correo.
 - `npm run build && npm start`.
 

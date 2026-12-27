@@ -18,10 +18,11 @@ const app: Application = express();
 if (env.isProduction) app.set('trust proxy', 1);
 
 app.use(helmet());
-app.use(cors({ origin: env.frontendUrl }));
+app.use(cors({ origin: env.frontendUrl, credentials: true }));
 app.use(compression());
 app.use(express.json({ limit: '100kb' }));
-if (env.nodeEnv !== 'test') app.use(morgan(env.isProduction ? 'combined' : 'dev'));
+// Sin IP ni navegador: el registro no identifica a quien visita la web
+if (env.nodeEnv !== 'test') app.use(morgan(env.isProduction ? ':date[iso] :method :url :status :response-time ms' : 'dev'));
 
 app.get('/health', (_request: Request, response: Response) => {
   response.json({ status: 'ok', timestamp: new Date().toISOString() });

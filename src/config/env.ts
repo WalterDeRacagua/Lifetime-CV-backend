@@ -1,15 +1,23 @@
+import { randomBytes } from 'crypto';
 import dotenv from 'dotenv';
 
 dotenv.config();
 
 const isProduction = process.env.NODE_ENV === 'production';
 
-/** En producción un secreto ausente es un error de arranque: nunca se firma con un valor conocido. */
+const requiredInProduction = (name: string): string | undefined => {
+  if (isProduction && !process.env[name]) throw new Error(`Missing required environment variable ${name}`);
+  return process.env[name];
+};
+
+/**
+ * Nunca se firma con un valor conocido: este código es público. Fuera de producción, si falta,
+ * se inventa uno en cada arranque.
+ */
 const secret = (name: string): string => {
-  const value = process.env[name];
-  if (value) return value;
-  if (isProduction) throw new Error(`Missing required environment variable ${name}`);
-  return `dev-only-${name.toLowerCase()}`;
+  const value = requiredInProduction(name) || randomBytes(32).toString('hex');
+  if (value.length < 32) throw new Error(`${name} must have 32 characters or more: openssl rand -hex 32`);
+  return value;
 };
 
 export const env = {
@@ -21,13 +29,12 @@ export const env = {
     host: process.env.DB_HOST || 'localhost',
     port: Number(process.env.DB_PORT || 5432),
     user: process.env.DB_USER || 'postgres',
-    password: process.env.DB_PASSWORD || 'postgres',
+    password: requiredInProduction('DB_PASSWORD') || 'postgres',
     name: process.env.DB_NAME || 'lifetime_cv',
     logging: process.env.TYPEORM_LOGGING === 'true',
   },
   jwt: {
     accessSecret: secret('JWT_SECRET'),
-    refreshSecret: secret('JWT_REFRESH_SECRET'),
   },
   smtp: {
     host: process.env.SMTP_HOST,

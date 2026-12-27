@@ -132,8 +132,6 @@ export const loginRules: ValidationChain[] = [
   body('password').isString().isLength({ min: 1, max: 72 }).withMessage('Password is required'),
 ];
 
-export const refreshRules: ValidationChain[] = [body('refreshToken').isJWT().withMessage('Refresh token is required')];
-
 export const visitRules: ValidationChain[] = [
   body('path').isIn(['home', 'experiences', 'projects', 'skills', 'contact', 'cv']),
   body('language').isIn(['es', ...LANGUAGES]),

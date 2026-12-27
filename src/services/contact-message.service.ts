@@ -14,7 +14,7 @@ export class ContactMessageService {
   async create(data: Partial<ContactMessage>): Promise<void> {
     const message = await this.repository.save(this.repository.create(data));
     // El mensaje ya está guardado: si falla el correo, no se pierde ni se muestra error al visitante
-    this.mail.notifyContact(message).catch((error) => console.error('Contact email failed:', error));
+    this.mail.notifyContact(message).catch((error) => console.error('Contact email failed:', error.message));
   }
 
   async setRead(id: number, isRead: boolean): Promise<ContactMessage> {

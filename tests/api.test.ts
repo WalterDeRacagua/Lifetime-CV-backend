@@ -1,14 +1,18 @@
 import 'reflect-metadata';
 import bcrypt from 'bcrypt';
+import jwt from 'jsonwebtoken';
 import request from 'supertest';
 import app from '../src/app';
 import { AppDataSource } from '../src/config/database';
+import { ContactMessage } from '../src/entities/contact-message.entity';
+import { Session } from '../src/entities/session.entity';
 import { User } from '../src/entities/user.entity';
+import { purgeExpired } from '../src/services/retention.service';
 
 const api = '/api/v1';
 const credentials = { email: 'admin@test.dev', password: 'una-clave-de-prueba' };
 let token = '';
-let refreshToken = '';
+let cookie = '';
 const auth = (): [string, string] => ['Authorization', `Bearer ${token}`];
 
 beforeAll(async () => {
@@ -21,7 +25,8 @@ beforeAll(async () => {
     name: 'Admin',
   });
   const login = await request(app).post(`${api}/auth/login`).send(credentials).expect(200);
-  ({ accessToken: token, refreshToken } = login.body.data);
+  token = login.body.data.accessToken;
+  cookie = login.headers['set-cookie'][0];
 });
 
 afterAll(() => AppDataSource.destroy());
@@ -40,13 +45,35 @@ describe('autenticación', () => {
 
   test('datos mal formados devuelven 400', () => request(app).post(`${api}/auth/login`).send({ email: 'no' }).expect(400));
 
-  test('el refresh token da un token de acceso que funciona', async () => {
-    const { body } = await request(app).post(`${api}/auth/refresh`).send({ refreshToken }).expect(200);
+  test('la sesión va en una cookie que JavaScript no puede leer, y no en la respuesta', async () => {
+    expect(cookie).toMatch(/^lcv_session=[\w-]{43};.*HttpOnly; SameSite=Strict$/);
+    const { body } = await request(app).post(`${api}/auth/login`).send(credentials).expect(200);
+    expect(Object.keys(body.data).sort()).toEqual(['accessToken', 'user']);
+  });
+
+  test('la cookie da un token de acceso que funciona', async () => {
+    const { body } = await request(app).post(`${api}/auth/refresh`).set('Cookie', cookie).expect(200);
     await request(app).get(`${api}/auth/me`).set('Authorization', `Bearer ${body.data.accessToken}`).expect(200);
   });
 
-  test('un token de refresco no sirve como token de acceso', () =>
-    request(app).get(`${api}/auth/me`).set('Authorization', `Bearer ${refreshToken}`).expect(401));
+  test('sin cookie, o con una inventada, no hay token de acceso', async () => {
+    await request(app).post(`${api}/auth/refresh`).expect(401);
+    await request(app).post(`${api}/auth/refresh`).set('Cookie', 'lcv_session=inventada').expect(401);
+  });
+
+  test('al cerrar sesión, la misma cookie deja de servir', async () => {
+    const login = await request(app).post(`${api}/auth/login`).send(credentials).expect(200);
+    const mine = login.headers['set-cookie'][0];
+    await request(app).post(`${api}/auth/refresh`).set('Cookie', mine).expect(200);
+    await request(app).post(`${api}/auth/logout`).set('Cookie', mine).expect(204);
+    await request(app).post(`${api}/auth/refresh`).set('Cookie', mine).expect(401);
+    await request(app).post(`${api}/auth/refresh`).set('Cookie', cookie).expect(200);
+  });
+
+  test('un token firmado con la antigua clave de desarrollo no entra', async () => {
+    const forged = jwt.sign({ userId: 1, email: credentials.email }, 'dev-only-jwt_secret');
+    await request(app).get(`${api}/contact`).set('Authorization', `Bearer ${forged}`).expect(401);
+  });
 
   test.each(['experiences', 'projects', 'skills', 'education'])('escribir en %s exige sesión', async (path) => {
     await request(app).post(`${api}/${path}`).send({}).expect(401);
@@ -229,4 +256,27 @@ describe('contacto y visitas', () => {
     for (let i = 0; i < 6; i++) status = (await request(app).post(`${api}/contact`).send({})).status;
     expect(status).toBe(429);
   });
+});
+
+test('se borran los mensajes de más de 12 meses y las sesiones caducadas', async () => {
+  const messages = AppDataSource.getRepository(ContactMessage);
+  const sessions = AppDataSource.getRepository(Session);
+  const message = { name: 'Ada', email: 'ada@test.dev', subject: 'Hola', message: 'Un mensaje de prueba' };
+  const monthsAgo = (months: number): Date => {
+    const date = new Date();
+    date.setMonth(date.getMonth() - months);
+    return date;
+  };
+  const old = await messages.save({ ...message, createdAt: monthsAgo(13) });
+  const recent = await messages.save({ ...message, createdAt: monthsAgo(11) });
+  const user = await AppDataSource.getRepository(User).findOneByOrFail({ email: credentials.email });
+  const expired = await sessions.save({ tokenHash: 'caducada', user, expiresAt: monthsAgo(1) });
+  const open = await sessions.countBy({ user: { id: user.id } });
+
+  await purgeExpired();
+
+  expect(await messages.existsBy({ id: old.id })).toBe(false);
+  expect(await messages.existsBy({ id: recent.id })).toBe(true);
+  expect(await sessions.existsBy({ id: expired.id })).toBe(false);
+  expect(await sessions.countBy({ user: { id: user.id } })).toBe(open - 1);
 });

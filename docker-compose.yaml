@@ -6,7 +6,8 @@ services:
     container_name: lifetime-cv-postgres
     restart: unless-stopped
     ports:
-      - '5432:5432'
+      # Solo desde este equipo: sin 127.0.0.1, cualquiera de la misma red podría conectarse
+      - '127.0.0.1:${DB_PORT:-5432}:5432'
     environment:
       POSTGRES_USER: ${DB_USER:-postgres}
       POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}

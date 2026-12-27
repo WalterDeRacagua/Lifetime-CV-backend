@@ -21,7 +21,10 @@ The seed can be repeated: it only fills in what is empty. The API docs are at ht
 
 ## In production
 
-- `JWT_SECRET` and `JWT_REFRESH_SECRET` are required: the API does not start without them.
+- Set `NODE_ENV=production`. `JWT_SECRET` (32 characters or more) and `DB_PASSWORD` are required: the API does not start without them.
+- The site and the API must share a domain, such as `mydomain.com` and `api.mydomain.com`, and use HTTPS. Otherwise the browser does not send the session cookie.
+- Contact messages are deleted after 12 months. Copies sent by email are yours to delete.
+- The request log does not keep the IP. Check what your hosting provider keeps.
 - With `SMTP_HOST` and `CONTACT_NOTIFY_TO`, each message is also sent by email.
 - `npm run build && npm start`.
 
