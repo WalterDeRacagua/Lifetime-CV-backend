@@ -1,15 +1,34 @@
 import { Router } from 'express';
-import { AuthController } from '../controllers/auth.controller';
 import { authMiddleware } from '../middlewares/auth.middleware';
-import { loginValidation, handleValidationErrors } from '../validators/auth.validator';
+import { loginLimiter } from '../middlewares/rate-limit.middleware';
+import { AuthService } from '../services/auth.service';
+import { asyncHandler } from '../utils/async-handler';
+import { loginRules, refreshRules } from '../validators/content.validator';
+import { validate } from '../validators/validate';
 
 const router = Router();
-const authController = new AuthController();
+const auth = new AuthService();
 
-router.post('/login', loginValidation, handleValidationErrors, authController.login);
+router.post(
+  '/login',
+  loginLimiter,
+  ...validate(loginRules),
+  asyncHandler(async (request, response) => {
+    const { email, password } = request.body;
+    response.json({ status: 'success', data: await auth.login(email, password) });
+  }),
+);
 
-router.post('/refresh', authController.refresh);
+router.post(
+  '/refresh',
+  ...validate(refreshRules),
+  asyncHandler(async (request, response) => {
+    response.json({ status: 'success', data: { accessToken: await auth.refreshAccessToken(request.body.refreshToken) } });
+  }),
+);
 
-router.get('/me', authMiddleware, authController.me);
+router.get('/me', authMiddleware, (request, response) => {
+  response.json({ status: 'success', data: { user: request.user } });
+});
 
 export default router;

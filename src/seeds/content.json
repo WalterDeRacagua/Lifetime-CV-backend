@@ -1,0 +1,886 @@
+{
+  "profile": {
+    "fullName": "Sergio Sánchez Carrasco",
+    "headline": "Full Stack Developer",
+    "intro": "Ingeniero de software en Madrid. Desarrollo herramientas de datos en icaria Technology.",
+    "about": "Terminé Ingeniería de Software en la Universidad Complutense de Madrid en junio de 2026. Antes de acabar la carrera entré de prácticas en Digital55, en el sistema de fondos de inversión de Bankinter. Me contrataron, me asignaron a icaria Technology y en noviembre pasé a su plantilla. Uso Claude, ChatGPT y otras herramientas de IA, también para editar los vídeos de mi canal de viajes. Lo próximo que quiero estudiar por mi cuenta es ciberseguridad e inteligencia artificial.",
+    "email": "sergiosanchezcarrascoempresa@gmail.com",
+    "location": "Madrid, España",
+    "linkedinUrl": "https://www.linkedin.com/in/sergio-s%C3%A1nchez-carrasco-1a696b336/",
+    "githubUsername": "WalterDeRacagua",
+    "availableForWork": false,
+    "translations": {
+      "en": {
+        "headline": "Full Stack Developer",
+        "intro": "Software engineer in Madrid. I build data tools at icaria Technology.",
+        "about": "I finished my Software Engineering degree at the Complutense University of Madrid in June 2026. Before graduating I joined Digital55 as an intern, on Bankinter’s investment fund system. They hired me, assigned me to icaria Technology, and in November I joined icaria’s own staff. I use Claude, ChatGPT and other AI tools, including to edit the videos on my travel channel. Next, I want to study cybersecurity and artificial intelligence on my own."
+      },
+      "fr": {
+        "headline": "Développeur Full Stack",
+        "intro": "Ingénieur logiciel à Madrid. Je développe des outils de données chez icaria Technology.",
+        "about": "J’ai terminé mes études de génie logiciel à l’université Complutense de Madrid en juin 2026. Avant la fin du cursus, je suis entré en stage chez Digital55, sur le système de fonds d’investissement de Bankinter. J’y ai été embauché, puis affecté chez icaria Technology, dont j’ai rejoint l’effectif en novembre. J’utilise Claude, ChatGPT et d’autres outils d’IA, y compris pour monter les vidéos de ma chaîne de voyage. Je veux maintenant étudier par moi-même la cybersécurité et l’intelligence artificielle."
+      },
+      "de": {
+        "headline": "Full-Stack-Entwickler",
+        "intro": "Softwareingenieur in Madrid. Ich entwickle Datenwerkzeuge bei icaria Technology.",
+        "about": "Mein Studium der Softwaretechnik an der Universität Complutense Madrid habe ich im Juni 2026 abgeschlossen. Noch davor kam ich als Praktikant zu Digital55, zum Investmentfondssystem von Bankinter. Ich wurde übernommen, bei icaria Technology eingesetzt und gehöre dort seit November zur Belegschaft. Ich nutze Claude, ChatGPT und andere KI-Werkzeuge, auch für den Schnitt der Videos auf meinem Reisekanal. Als Nächstes möchte ich mich selbstständig in Cybersicherheit und künstliche Intelligenz einarbeiten."
+      }
+    }
+  },
+  "experiences": [
+    {
+      "company": "icaria Technology",
+      "position": "Programador junior",
+      "location": "Madrid, España",
+      "startDate": "2026-11-01",
+      "endDate": null,
+      "isCurrent": true,
+      "description": "En noviembre pasé a la plantilla de icaria. Hago el mismo trabajo que antes, ahora más centrado en icaria Data Governance: frontend y backend, con Angular, Java y PostgreSQL.",
+      "translations": {
+        "en": {
+          "position": "Junior Programmer",
+          "description": "In November I joined icaria’s own staff. I do the same work as before, now more focused on icaria Data Governance: frontend and backend, with Angular, Java and PostgreSQL."
+        },
+        "fr": {
+          "position": "Programmeur junior",
+          "description": "En novembre, j’ai rejoint l’effectif d’icaria. Je fais le même travail qu’avant, désormais davantage sur icaria Data Governance : frontend et backend, avec Angular, Java et PostgreSQL."
+        },
+        "de": {
+          "position": "Junior-Programmierer",
+          "description": "Seit November gehöre ich zur Belegschaft von icaria. Die Arbeit ist dieselbe wie zuvor, jetzt mit Schwerpunkt auf icaria Data Governance: Frontend und Backend mit Angular, Java und PostgreSQL."
+        }
+      }
+    },
+    {
+      "company": "Digital55",
+      "position": "Junior Developer",
+      "location": "Madrid, España",
+      "startDate": "2026-05-01",
+      "endDate": "2026-11-01",
+      "isCurrent": false,
+      "description": "Digital55 me contrató al terminar las prácticas y me asignó a icaria Technology. Trabajé sobre todo en icaria TDM: migré su frontend de Java a Angular y corregí fallos en algunos de sus procesos, en el frontend y en el backend.",
+      "translations": {
+        "en": {
+          "position": "Junior Developer",
+          "description": "Digital55 hired me when my internship ended and assigned me to icaria Technology. I worked mostly on icaria TDM: I migrated its frontend from Java to Angular and fixed faults in some of its processes, on the frontend and the backend."
+        },
+        "fr": {
+          "position": "Développeur junior",
+          "description": "Digital55 m’a embauché à la fin de mon stage et m’a affecté chez icaria Technology. J’ai surtout travaillé sur icaria TDM : j’ai migré son frontend de Java vers Angular et corrigé des anomalies dans certains processus, côté frontend et backend."
+        },
+        "de": {
+          "position": "Junior-Entwickler",
+          "description": "Digital55 hat mich nach dem Praktikum übernommen und bei icaria Technology eingesetzt. Ich arbeitete vor allem an icaria TDM: Ich migrierte das Frontend von Java auf Angular und behob Fehler in einigen Prozessen, im Frontend wie im Backend."
+        }
+      }
+    },
+    {
+      "company": "Digital55",
+      "position": "Desarrollador en prácticas",
+      "location": "Madrid, España",
+      "startDate": "2025-09-01",
+      "endDate": "2026-05-01",
+      "isCurrent": false,
+      "description": "Trabajé en los fondos de inversión de Bankinter: la ficha de cada fondo, con su rating de Morningstar, el comparador y el buscador. Frontend con Angular y backend con NestJS.",
+      "translations": {
+        "en": {
+          "position": "Developer, internship",
+          "description": "I worked on Bankinter’s investment funds: the page for each fund, with its Morningstar rating, the comparison tool and the screener. Frontend with Angular and backend with NestJS."
+        },
+        "fr": {
+          "position": "Développeur stagiaire",
+          "description": "J’ai travaillé sur les fonds d’investissement de Bankinter : la fiche de chaque fonds, avec sa notation Morningstar, le comparateur et le moteur de recherche. Frontend avec Angular et backend avec NestJS."
+        },
+        "de": {
+          "position": "Entwickler im Praktikum",
+          "description": "Ich arbeitete an den Investmentfonds von Bankinter: an der Seite jedes Fonds mit seinem Morningstar-Rating, am Vergleich und an der Suche. Frontend mit Angular und Backend mit NestJS."
+        }
+      }
+    }
+  ],
+  "projects": [
+    {
+      "name": "NapTx",
+      "kind": "university",
+      "description": "Mi TFG: pagar con el móvil sin conexión, con códigos QR y un contrato inteligente en Ethereum.",
+      "fullDescription": "Una aplicación Android para pagar con tokens aunque quien paga no tenga conexión. Los dos móviles se pasan cuatro códigos QR: el que paga firma con su huella y el que cobra, que sí tiene internet, registra el pago en un contrato de Ethereum. El contrato impide gastar dos veces el mismo dinero encadenando cada pago con el anterior. Escribí el contrato en Solidity con Remix y la aplicación en Java con Android Studio. Funciona en Sepolia, la red de pruebas de Ethereum.",
+      "technologies": [
+        "Solidity",
+        "Ethereum",
+        "Java",
+        "Android",
+        "web3j",
+        "ZXing",
+        "Room"
+      ],
+      "imageUrls": [
+        "projects/naptx.jpg"
+      ],
+      "demoUrl": null,
+      "githubUrl": "https://github.com/WalterDeRacagua/NaptX",
+      "featured": true,
+      "published": true,
+      "translations": {
+        "en": {
+          "description": "My final degree project: paying by phone while offline, with QR codes and an Ethereum smart contract.",
+          "fullDescription": "An Android app for paying with tokens even when the payer has no connection. The two phones exchange four QR codes: the payer signs with a fingerprint, and the payee, who is online, records the payment in an Ethereum contract. The contract prevents double spending by chaining each payment to the previous one. I wrote the contract in Solidity with Remix and the app in Java with Android Studio. It runs on Sepolia, Ethereum’s test network."
+        },
+        "fr": {
+          "description": "Mon projet de fin d’études : payer avec son téléphone sans connexion, avec des codes QR et un contrat intelligent sur Ethereum.",
+          "fullDescription": "Une application Android pour payer avec des jetons même quand le payeur n’a pas de connexion. Les deux téléphones échangent quatre codes QR : le payeur signe avec son empreinte et le bénéficiaire, connecté à internet, enregistre le paiement dans un contrat Ethereum. Le contrat empêche la double dépense en chaînant chaque paiement au précédent. J’ai écrit le contrat en Solidity avec Remix et l’application en Java avec Android Studio. Elle fonctionne sur Sepolia, le réseau de test d’Ethereum."
+        },
+        "de": {
+          "description": "Meine Abschlussarbeit: mit dem Handy ohne Verbindung bezahlen, mit QR-Codes und einem Smart Contract auf Ethereum.",
+          "fullDescription": "Eine Android-App, mit der man auch ohne eigene Verbindung mit Token bezahlt. Die beiden Handys tauschen vier QR-Codes aus: Wer zahlt, signiert per Fingerabdruck; wer kassiert und online ist, trägt die Zahlung in einen Ethereum-Vertrag ein. Der Vertrag verhindert doppeltes Ausgeben, indem er jede Zahlung mit der vorherigen verkettet. Den Vertrag habe ich in Solidity mit Remix geschrieben, die App in Java mit Android Studio. Sie läuft auf Sepolia, dem Testnetz von Ethereum."
+        }
+      }
+    },
+    {
+      "name": "Fondos de inversión",
+      "kind": "work",
+      "description": "Ficha, comparador y buscador de fondos de inversión para Bankinter.",
+      "fullDescription": "Lo hice en Digital55 durante las prácticas. Trabajé en la ficha de cada fondo, con su rating de Morningstar, en el comparador y en el buscador, tanto en el frontend, con Angular, como en el backend, con NestJS. El código es del cliente y no se puede enseñar.",
+      "technologies": [
+        "Angular",
+        "TypeScript",
+        "NestJS"
+      ],
+      "imageUrls": null,
+      "demoUrl": null,
+      "githubUrl": null,
+      "featured": false,
+      "published": true,
+      "translations": {
+        "en": {
+          "description": "Fund page, comparison tool and screener for Bankinter’s investment funds.",
+          "fullDescription": "I did this at Digital55 during my internship. I worked on the page for each fund, with its Morningstar rating, on the comparison tool and on the screener, both on the frontend, with Angular, and on the backend, with NestJS. The code belongs to the client and cannot be shown."
+        },
+        "fr": {
+          "description": "Fiche, comparateur et moteur de recherche de fonds d’investissement pour Bankinter.",
+          "fullDescription": "Réalisé chez Digital55 pendant mon stage. J’ai travaillé sur la fiche de chaque fonds, avec sa notation Morningstar, sur le comparateur et sur le moteur de recherche, côté frontend, avec Angular, et côté backend, avec NestJS. Le code appartient au client et ne peut pas être montré."
+        },
+        "de": {
+          "description": "Fondsseite, Vergleich und Suche für die Investmentfonds von Bankinter.",
+          "fullDescription": "Entstanden bei Digital55 während des Praktikums. Ich arbeitete an der Seite jedes Fonds mit seinem Morningstar-Rating, am Vergleich und an der Suche, im Frontend mit Angular und im Backend mit NestJS. Der Code gehört dem Kunden und kann nicht gezeigt werden."
+        }
+      }
+    },
+    {
+      "name": "icaria TDM",
+      "kind": "work",
+      "description": "Migración del frontend de Java a Angular y corrección de procesos.",
+      "fullDescription": "icaria TDM es el producto de icaria Technology para gestionar datos de prueba. Migré su frontend de Java a Angular y busqué y corregí fallos en algunos de sus procesos. Empecé contratado por Digital55 y ahora sigo desde la plantilla de icaria. El código es de la empresa y no se puede enseñar.",
+      "technologies": [
+        "Angular",
+        "Java",
+        "PostgreSQL"
+      ],
+      "imageUrls": null,
+      "demoUrl": null,
+      "githubUrl": null,
+      "featured": false,
+      "published": true,
+      "translations": {
+        "en": {
+          "description": "Migrating the frontend from Java to Angular and fixing processes.",
+          "fullDescription": "icaria TDM is icaria Technology’s product for managing test data. I migrated its frontend from Java to Angular, and traced and fixed faults in some of its processes. I started while employed by Digital55 and now continue as part of icaria’s staff. The code belongs to the company and cannot be shown."
+        },
+        "fr": {
+          "description": "Migration du frontend de Java vers Angular et correction de processus.",
+          "fullDescription": "icaria TDM est le produit d’icaria Technology pour gérer les données de test. J’ai migré son frontend de Java vers Angular, et j’ai recherché et corrigé des anomalies dans certains processus. J’ai commencé comme salarié de Digital55 et je continue aujourd’hui au sein d’icaria. Le code appartient à l’entreprise et ne peut pas être montré."
+        },
+        "de": {
+          "description": "Migration des Frontends von Java auf Angular und Fehlerbehebung in Prozessen.",
+          "fullDescription": "icaria TDM ist das Produkt von icaria Technology zur Verwaltung von Testdaten. Ich migrierte das Frontend von Java auf Angular und suchte und behob Fehler in einigen Prozessen. Angefangen habe ich als Angestellter von Digital55, heute mache ich als Teil von icaria weiter. Der Code gehört dem Unternehmen und kann nicht gezeigt werden."
+        }
+      }
+    },
+    {
+      "name": "Gestor de tareas",
+      "kind": "work",
+      "description": "La prueba técnica que hice para icaria Technology, con Angular 21.",
+      "fullDescription": "Un gestor de tareas con filtros, orden por prioridad, estado y fecha, un formulario que sirve para crear y editar, y un resumen de pendientes, completadas y vencidas. Lo hice en marzo de 2026, en dos días, con signals y componentes de PrimeNG. El README explica cada decisión técnica.",
+      "technologies": [
+        "Angular",
+        "TypeScript",
+        "PrimeNG"
+      ],
+      "imageUrls": null,
+      "demoUrl": null,
+      "githubUrl": "https://github.com/WalterDeRacagua/Icaria-Gestor-Tareas",
+      "featured": false,
+      "published": true,
+      "translations": {
+        "en": {
+          "description": "The technical test I took for icaria Technology, with Angular 21.",
+          "fullDescription": "A task manager with filters, sorting by priority, status and date, one form for both creating and editing, and a summary of pending, completed and overdue tasks. I built it in March 2026, over two days, with signals and PrimeNG components. The README explains each technical decision."
+        },
+        "fr": {
+          "description": "Le test technique que j’ai passé pour icaria Technology, avec Angular 21.",
+          "fullDescription": "Un gestionnaire de tâches avec filtres, tri par priorité, état et date, un même formulaire pour créer et modifier, et un résumé des tâches en attente, terminées et en retard. Je l’ai réalisé en mars 2026, en deux jours, avec les signals et des composants PrimeNG. Le README explique chaque décision technique."
+        },
+        "de": {
+          "description": "Der technische Test, den ich für icaria Technology gemacht habe, mit Angular 21.",
+          "fullDescription": "Eine Aufgabenverwaltung mit Filtern, Sortierung nach Priorität, Status und Datum, einem Formular zum Anlegen und Bearbeiten und einer Übersicht über offene, erledigte und überfällige Aufgaben. Gebaut im März 2026 in zwei Tagen, mit Signals und PrimeNG-Komponenten. Die README erklärt jede technische Entscheidung."
+        }
+      }
+    },
+    {
+      "name": "Lifetime CV",
+      "description": "Esta web: mi CV en cuatro idiomas, que edito desde un panel propio.",
+      "fullDescription": "Esta misma web. Un panel privado gestiona perfil, experiencia, proyectos, habilidades, formación y mensajes; la parte pública los muestra en español, inglés, francés y alemán, en claro u oscuro, y genera el CV listo para guardar en PDF. Detrás hay una API REST con autenticación JWT sobre PostgreSQL.",
+      "technologies": [
+        "Angular",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "TypeORM",
+        "PrimeNG",
+        "Claude"
+      ],
+      "imageUrls": [
+        "projects/lifetime-cv.jpg"
+      ],
+      "demoUrl": null,
+      "githubUrl": "https://github.com/WalterDeRacagua/Lifetime-CV-frontend",
+      "featured": false,
+      "published": true,
+      "translations": {
+        "en": {
+          "description": "This site: my CV in four languages, which I edit from my own panel.",
+          "fullDescription": "The very site you are on. A private panel manages profile, experience, projects, skills, education and messages; the public side shows them in Spanish, English, French and German, in light or dark, and produces a CV ready to save as PDF. Behind it is a REST API with JWT authentication on PostgreSQL."
+        },
+        "fr": {
+          "description": "Ce site : mon CV en quatre langues, que je modifie depuis mon propre panneau.",
+          "fullDescription": "Le site que vous consultez. Un panneau privé gère le profil, l’expérience, les projets, les compétences, la formation et les messages ; la partie publique les présente en espagnol, anglais, français et allemand, en clair ou en sombre, et produit un CV prêt à enregistrer en PDF. Derrière, une API REST avec authentification JWT sur PostgreSQL."
+        },
+        "de": {
+          "description": "Diese Website: mein Lebenslauf in vier Sprachen, den ich in einem eigenen Adminbereich pflege.",
+          "fullDescription": "Genau diese Website. Ein privater Bereich verwaltet Profil, Erfahrung, Projekte, Kenntnisse, Ausbildung und Nachrichten; die öffentliche Seite zeigt sie auf Spanisch, Englisch, Französisch und Deutsch, hell oder dunkel, und erzeugt einen Lebenslauf, der sich als PDF speichern lässt. Dahinter steht eine REST-API mit JWT-Anmeldung auf PostgreSQL."
+        }
+      },
+      "kind": "personal"
+    },
+    {
+      "name": "Selah",
+      "kind": "personal",
+      "description": "Aplicación para aprender la Biblia con lecciones cortas, al estilo de Duolingo. En desarrollo.",
+      "fullDescription": "Un camino de lecciones que sigue el orden de la Biblia. Cada una tiene preguntas, huecos que rellenar y parejas, explica por qué una respuesta está bien o mal, repite lo fallado y termina con una pausa para orar. También se puede leer la Biblia completa dentro de la aplicación. La estoy desarrollando con ayuda de Claude y de momento hay lecciones de Génesis y del Evangelio de Marcos.",
+      "technologies": [
+        "Angular",
+        "TypeScript",
+        "PWA",
+        "Claude"
+      ],
+      "imageUrls": [
+        "projects/selah.jpg"
+      ],
+      "demoUrl": null,
+      "githubUrl": null,
+      "featured": false,
+      "published": true,
+      "translations": {
+        "en": {
+          "description": "An app for learning the Bible through short lessons, in the style of Duolingo. In development.",
+          "fullDescription": "A path of lessons that follows the order of the Bible. Each one has questions, gaps to fill and pairs to match, explains why an answer is right or wrong, repeats what you missed and ends with a pause to pray. The full Bible can also be read inside the app. I am building it with Claude’s help, and so far there are lessons on Genesis and the Gospel of Mark. The app is in Spanish."
+        },
+        "fr": {
+          "description": "Une application pour apprendre la Bible en leçons courtes, à la manière de Duolingo. En développement.",
+          "fullDescription": "Un parcours de leçons qui suit l’ordre de la Bible. Chacune propose des questions, des textes à trous et des paires, explique pourquoi une réponse est juste ou fausse, reprend les erreurs et se termine par une pause pour prier. On peut aussi lire la Bible entière dans l’application. Je la développe avec l’aide de Claude ; il y a pour l’instant des leçons sur la Genèse et l’Évangile de Marc. L’application est en espagnol."
+        },
+        "de": {
+          "description": "Eine App, um die Bibel in kurzen Lektionen zu lernen, ähnlich wie bei Duolingo. In Entwicklung.",
+          "fullDescription": "Ein Lernweg, der der Reihenfolge der Bibel folgt. Jede Lektion hat Fragen, Lückentexte und Paare, erklärt, warum eine Antwort richtig oder falsch ist, wiederholt Fehler und endet mit einer Pause zum Beten. Auch die ganze Bibel lässt sich in der App lesen. Ich entwickle sie mit Hilfe von Claude; bisher gibt es Lektionen zu Genesis und zum Markusevangelium. Die App ist auf Spanisch."
+        }
+      }
+    },
+    {
+      "name": "Famground",
+      "kind": "personal",
+      "description": "Trece juegos para jugar en familia en casa, con la tele y los móviles: bingo, trivial, el impostor…",
+      "fullDescription": "Un móvil Android lleva la partida y enseña el tablero en la tele. Los demás entran escaneando un QR por la wifi, sin instalar nada, y cada uno ve lo suyo en su pantalla. Juegan de 2 a 17 personas y hay bingo, trivial, impostor, la oca, carreras de caballos y ocho juegos más, con objetos en 3D hechos en Blender y mi propia voz. Lo he hecho con Claude para la Navidad de 2026.",
+      "technologies": [
+        "JavaScript",
+        "WebGL",
+        "WebSocket",
+        "Java",
+        "Android",
+        "Blender",
+        "Claude"
+      ],
+      "imageUrls": [
+        "projects/famground.jpg"
+      ],
+      "demoUrl": null,
+      "githubUrl": null,
+      "featured": false,
+      "published": true,
+      "translations": {
+        "en": {
+          "description": "Thirteen games to play at home as a family, using the TV and everyone’s phones: bingo, trivia, impostor…",
+          "fullDescription": "An Android phone runs the game and shows the board on the TV. Everyone else joins by scanning a QR code over the wifi, with nothing to install, and sees their own part on their screen. It takes 2 to 17 players and has bingo, trivia, impostor, the game of the goose, horse races and eight more, with 3D objects made in Blender and my own voice. I built it with Claude for Christmas 2026. It is in Spanish."
+        },
+        "fr": {
+          "description": "Treize jeux pour jouer en famille à la maison, avec la télé et les téléphones : bingo, quiz, imposteur…",
+          "fullDescription": "Un téléphone Android mène la partie et affiche le plateau sur la télé. Les autres rejoignent en scannant un QR par le wifi, sans rien installer, et chacun voit sa partie sur son écran. De 2 à 17 joueurs, avec bingo, quiz, imposteur, jeu de l’oie, courses de chevaux et huit autres jeux, des objets 3D réalisés dans Blender et ma propre voix. Je l’ai réalisé avec Claude pour Noël 2026. En espagnol."
+        },
+        "de": {
+          "description": "Dreizehn Spiele für die Familie zu Hause, mit Fernseher und Handys: Bingo, Quiz, Impostor…",
+          "fullDescription": "Ein Android-Handy leitet das Spiel und zeigt das Spielfeld auf dem Fernseher. Alle anderen steigen per QR-Code über das WLAN ein, ohne etwas zu installieren, und sehen ihren Teil auf dem eigenen Bildschirm. Für 2 bis 17 Personen, mit Bingo, Quiz, Impostor, Gänsespiel, Pferderennen und acht weiteren Spielen, 3D-Objekten aus Blender und meiner eigenen Stimme. Gebaut mit Claude für Weihnachten 2026. Auf Spanisch."
+        }
+      }
+    },
+    {
+      "name": "Ada & Sergio",
+      "description": "Canal de YouTube de viajes. Desde septiembre de 2026 aprendo a editar los vídeos con IA.",
+      "fullDescription": "Vlogs de viaje que grabo y publico con Ada. Desde septiembre de 2026 aprendo a editarlos con IA: Claude me ayuda a automatizar el montaje en DaVinci Resolve y ChatGPT, con las miniaturas. El canal tiene también su web, hecha con Claude: Angular, un programa en Java que recoge los vídeos nuevos y Cloudflare Pages para publicarla.",
+      "technologies": [
+        "DaVinci Resolve",
+        "Claude",
+        "ChatGPT",
+        "Angular",
+        "Java"
+      ],
+      "imageUrls": [
+        "projects/ada-sergio.jpg"
+      ],
+      "demoUrl": "https://www.youtube.com/@adaxsergio",
+      "githubUrl": null,
+      "featured": false,
+      "published": true,
+      "translations": {
+        "en": {
+          "description": "A travel channel on YouTube. Since September 2026 I have been learning to edit the videos with AI.",
+          "fullDescription": "Travel vlogs I film and publish with Ada. Since September 2026 I have been learning to edit them with AI: Claude helps me automate the editing in DaVinci Resolve, and ChatGPT helps with the thumbnails. The channel also has its own website, built with Claude: Angular, a Java program that picks up new videos, and Cloudflare Pages for hosting."
+        },
+        "fr": {
+          "description": "Une chaîne YouTube de voyage. Depuis septembre 2026, j’apprends à monter les vidéos avec l’IA.",
+          "fullDescription": "Des vlogs de voyage que je filme et publie avec Ada. Depuis septembre 2026, j’apprends à les monter avec l’IA : Claude m’aide à automatiser le montage dans DaVinci Resolve et ChatGPT, avec les miniatures. La chaîne a aussi son site, réalisé avec Claude : Angular, un programme Java qui récupère les nouvelles vidéos et Cloudflare Pages pour l’hébergement."
+        },
+        "de": {
+          "description": "Ein Reisekanal auf YouTube. Seit September 2026 lerne ich, die Videos mit KI zu schneiden.",
+          "fullDescription": "Reisevlogs, die ich mit Ada filme und veröffentliche. Seit September 2026 lerne ich, sie mit KI zu schneiden: Claude hilft mir, den Schnitt in DaVinci Resolve zu automatisieren, ChatGPT bei den Vorschaubildern. Der Kanal hat auch eine eigene Website, mit Claude gebaut: Angular, ein Java-Programm, das neue Videos übernimmt, und Cloudflare Pages als Hosting."
+        }
+      },
+      "kind": "personal"
+    },
+    {
+      "name": "Aureon Mobility",
+      "kind": "university",
+      "description": "Reservas de coches eléctricos para una red de concesionarios.",
+      "fullDescription": "Proyecto de Aplicaciones Web, hecho con Javier Pasamontes. Los empleados reservan vehículos y los administradores gestionan coches, usuarios y concesionarios, con estadísticas y un mapa. Se puede cambiar el contraste y el tamaño de letra, y definir atajos de teclado.",
+      "technologies": [
+        "Node.js",
+        "Express",
+        "MySQL",
+        "EJS",
+        "Bootstrap"
+      ],
+      "imageUrls": [
+        "projects/aureon.jpg"
+      ],
+      "demoUrl": null,
+      "githubUrl": "https://github.com/WalterDeRacagua/AureonMobility",
+      "featured": false,
+      "published": true,
+      "translations": {
+        "en": {
+          "description": "Electric car bookings for a network of dealerships.",
+          "fullDescription": "A Web Applications course project, made with Javier Pasamontes. Employees book vehicles and administrators manage cars, users and dealerships, with statistics and a map. Users can change contrast and text size, and set keyboard shortcuts."
+        },
+        "fr": {
+          "description": "Réservation de voitures électriques pour un réseau de concessionnaires.",
+          "fullDescription": "Projet du cours d’applications web, réalisé avec Javier Pasamontes. Les employés réservent des véhicules et les administrateurs gèrent voitures, utilisateurs et concessions, avec des statistiques et une carte. On peut modifier le contraste et la taille du texte, et définir des raccourcis clavier."
+        },
+        "de": {
+          "description": "Buchung von Elektroautos für ein Netz von Autohäusern.",
+          "fullDescription": "Projekt aus dem Kurs Webanwendungen, gemeinsam mit Javier Pasamontes. Angestellte buchen Fahrzeuge, Administratoren verwalten Autos, Nutzer und Autohäuser, mit Statistiken und einer Karte. Kontrast und Schriftgröße lassen sich ändern, Tastenkürzel festlegen."
+        }
+      }
+    },
+    {
+      "name": "ParkIT",
+      "kind": "university",
+      "description": "Buscador de aparcamiento con plazas en un mapa y reserva.",
+      "fullDescription": "Proyecto de la carrera, hecho entre seis personas. El conductor busca plaza en un mapa y la reserva; las empresas piden dar de alta sus aparcamientos y un administrador lo aprueba. Trabajé sobre todo en la parte de empresa, las solicitudes y las reservas.",
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "Thymeleaf",
+        "WebSocket",
+        "Leaflet"
+      ],
+      "imageUrls": null,
+      "demoUrl": null,
+      "githubUrl": "https://github.com/WalterDeRacagua/ParkIT",
+      "featured": false,
+      "published": true,
+      "translations": {
+        "en": {
+          "description": "A parking finder with spaces on a map and booking.",
+          "fullDescription": "A degree project built by six people. Drivers look for a space on a map and book it; companies ask to register their car parks and an administrator approves them. I worked mostly on the company side, the requests and the bookings."
+        },
+        "fr": {
+          "description": "Une recherche de stationnement avec places sur une carte et réservation.",
+          "fullDescription": "Projet universitaire réalisé à six. Le conducteur cherche une place sur une carte et la réserve ; les entreprises demandent l’ajout de leurs parkings et un administrateur valide. J’ai surtout travaillé sur la partie entreprise, les demandes et les réservations."
+        },
+        "de": {
+          "description": "Parkplatzsuche mit Karte und Reservierung.",
+          "fullDescription": "Studienprojekt eines sechsköpfigen Teams. Fahrer suchen auf einer Karte einen Platz und reservieren ihn; Unternehmen beantragen die Aufnahme ihrer Parkhäuser, ein Administrator gibt sie frei. Ich arbeitete vor allem am Unternehmensbereich, an den Anträgen und den Reservierungen."
+        }
+      }
+    },
+    {
+      "name": "Votación cuadrática",
+      "kind": "university",
+      "description": "Contratos para votar propuestas en Ethereum, donde cada voto extra cuesta más.",
+      "fullDescription": "Práctica de la asignatura de Blockchain. Los participantes compran tokens y votan propuestas: un voto cuesta un token, dos cuestan cuatro y tres cuestan nueve, para que tener más dinero no dé tanto poder. Las propuestas que llegan al umbral se aprueban y reciben su presupuesto.",
+      "technologies": [
+        "Solidity",
+        "Ethereum",
+        "Remix"
+      ],
+      "imageUrls": null,
+      "demoUrl": null,
+      "githubUrl": "https://github.com/WalterDeRacagua/SistemaVotacionCuadratica",
+      "featured": false,
+      "published": true,
+      "translations": {
+        "en": {
+          "description": "Contracts for voting on proposals on Ethereum, where each extra vote costs more.",
+          "fullDescription": "An assignment for the Blockchain course. Participants buy tokens and vote on proposals: one vote costs one token, two cost four and three cost nine, so that having more money gives less of an edge. Proposals that reach the threshold are approved and receive their budget."
+        },
+        "fr": {
+          "description": "Des contrats pour voter des propositions sur Ethereum, où chaque vote supplémentaire coûte plus cher.",
+          "fullDescription": "Travail pour le cours de blockchain. Les participants achètent des jetons et votent : un vote coûte un jeton, deux en coûtent quatre et trois en coûtent neuf, pour que l’argent donne moins de pouvoir. Les propositions qui atteignent le seuil sont approuvées et reçoivent leur budget."
+        },
+        "de": {
+          "description": "Verträge zur Abstimmung über Vorschläge auf Ethereum, bei denen jede weitere Stimme mehr kostet.",
+          "fullDescription": "Aufgabe aus dem Blockchain-Kurs. Teilnehmer kaufen Token und stimmen ab: Eine Stimme kostet einen Token, zwei kosten vier und drei kosten neun, damit Geld weniger Macht verleiht. Vorschläge, die die Schwelle erreichen, werden angenommen und erhalten ihr Budget."
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "name": "Angular",
+      "category": "Frontend",
+      "years": 1,
+      "translations": null,
+      "usedIn": "Digital55, icaria Technology",
+      "icon": null,
+      "example": null
+    },
+    {
+      "name": "TypeScript",
+      "category": "Frontend",
+      "years": 1,
+      "translations": null,
+      "usedIn": "Digital55, icaria Technology",
+      "icon": null,
+      "example": null
+    },
+    {
+      "name": "HTML",
+      "category": "Frontend",
+      "years": 1,
+      "translations": null,
+      "usedIn": "Digital55, icaria Technology",
+      "icon": null,
+      "example": null
+    },
+    {
+      "name": "CSS",
+      "category": "Frontend",
+      "years": 1,
+      "translations": null,
+      "usedIn": "Digital55, icaria Technology",
+      "icon": null,
+      "example": null
+    },
+    {
+      "name": "Android",
+      "category": "Frontend",
+      "years": 0,
+      "usedIn": "Universidad",
+      "icon": null,
+      "example": null,
+      "translations": {
+        "en": {
+          "usedIn": "University"
+        },
+        "fr": {
+          "usedIn": "Université"
+        },
+        "de": {
+          "usedIn": "Universität"
+        }
+      }
+    },
+    {
+      "name": "Java",
+      "category": "Backend",
+      "years": 0,
+      "usedIn": "Universidad, icaria Technology",
+      "icon": null,
+      "example": null,
+      "translations": {
+        "en": {
+          "usedIn": "University, icaria Technology"
+        },
+        "fr": {
+          "usedIn": "Université, icaria Technology"
+        },
+        "de": {
+          "usedIn": "Universität, icaria Technology"
+        }
+      }
+    },
+    {
+      "name": "NestJS",
+      "category": "Backend",
+      "years": 0,
+      "translations": null,
+      "usedIn": "Digital55",
+      "icon": null,
+      "example": null
+    },
+    {
+      "name": "Node.js",
+      "category": "Backend",
+      "years": 0,
+      "translations": {
+        "en": {
+          "usedIn": "University, Digital55"
+        },
+        "fr": {
+          "usedIn": "Université, Digital55"
+        },
+        "de": {
+          "usedIn": "Universität, Digital55"
+        }
+      },
+      "usedIn": "Universidad, Digital55",
+      "icon": null,
+      "example": null
+    },
+    {
+      "name": "Express",
+      "category": "Backend",
+      "years": 0,
+      "translations": {
+        "en": {
+          "usedIn": "University"
+        },
+        "fr": {
+          "usedIn": "Université"
+        },
+        "de": {
+          "usedIn": "Universität"
+        }
+      },
+      "usedIn": "Universidad",
+      "icon": null,
+      "example": null
+    },
+    {
+      "name": "Spring Boot",
+      "category": "Backend",
+      "years": 0,
+      "usedIn": "Universidad",
+      "icon": null,
+      "example": null,
+      "translations": {
+        "en": {
+          "usedIn": "University"
+        },
+        "fr": {
+          "usedIn": "Université"
+        },
+        "de": {
+          "usedIn": "Universität"
+        }
+      }
+    },
+    {
+      "name": "Solidity",
+      "category": "Backend",
+      "years": 0,
+      "usedIn": "Universidad",
+      "icon": null,
+      "example": null,
+      "translations": {
+        "en": {
+          "usedIn": "University"
+        },
+        "fr": {
+          "usedIn": "Université"
+        },
+        "de": {
+          "usedIn": "Universität"
+        }
+      }
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Database",
+      "years": 0,
+      "translations": {
+        "en": {
+          "usedIn": "University, icaria Technology"
+        },
+        "fr": {
+          "usedIn": "Université, icaria Technology"
+        },
+        "de": {
+          "usedIn": "Universität, icaria Technology"
+        }
+      },
+      "usedIn": "Universidad, icaria Technology",
+      "icon": null,
+      "example": null
+    },
+    {
+      "name": "MySQL",
+      "category": "Database",
+      "years": 0,
+      "usedIn": "Universidad, Digital55, icaria Technology",
+      "icon": null,
+      "example": null,
+      "translations": {
+        "en": {
+          "usedIn": "University, Digital55, icaria Technology"
+        },
+        "fr": {
+          "usedIn": "Université, Digital55, icaria Technology"
+        },
+        "de": {
+          "usedIn": "Universität, Digital55, icaria Technology"
+        }
+      }
+    },
+    {
+      "name": "MongoDB",
+      "category": "Database",
+      "years": 0,
+      "translations": {
+        "en": {
+          "usedIn": "University"
+        },
+        "fr": {
+          "usedIn": "Université"
+        },
+        "de": {
+          "usedIn": "Universität"
+        }
+      },
+      "usedIn": "Universidad",
+      "icon": null,
+      "example": null
+    },
+    {
+      "name": "Git",
+      "category": "DevOps",
+      "years": 0,
+      "translations": {
+        "en": {
+          "usedIn": "University, Digital55, icaria Technology"
+        },
+        "fr": {
+          "usedIn": "Université, Digital55, icaria Technology"
+        },
+        "de": {
+          "usedIn": "Universität, Digital55, icaria Technology"
+        }
+      },
+      "usedIn": "Universidad, Digital55, icaria Technology",
+      "icon": null,
+      "example": null
+    },
+    {
+      "name": "Docker",
+      "category": "DevOps",
+      "years": 0,
+      "translations": null,
+      "usedIn": "Digital55, icaria Technology",
+      "icon": null,
+      "example": null
+    },
+    {
+      "name": "Claude",
+      "category": "AI",
+      "years": 0,
+      "translations": null,
+      "usedIn": null,
+      "icon": null,
+      "example": null
+    },
+    {
+      "name": "ChatGPT",
+      "category": "AI",
+      "years": 0,
+      "translations": null,
+      "usedIn": null,
+      "icon": null,
+      "example": null
+    },
+    {
+      "name": "Comunicación",
+      "category": "Personal",
+      "years": 0,
+      "usedIn": null,
+      "icon": "communication",
+      "example": "El protocolo de pago de mi TFG está explicado paso a paso en su README, con un esquema de los cuatro QR.",
+      "translations": {
+        "en": {
+          "name": "Communication",
+          "example": "My final project’s payment protocol is explained step by step in its README, with a diagram of the four QR codes."
+        },
+        "fr": {
+          "name": "Communication",
+          "example": "Le protocole de paiement de mon projet de fin d’études est expliqué pas à pas dans son README, avec un schéma des quatre QR."
+        },
+        "de": {
+          "name": "Kommunikation",
+          "example": "Das Zahlungsprotokoll meiner Abschlussarbeit ist in der README Schritt für Schritt erklärt, mit einem Schema der vier QR-Codes."
+        }
+      }
+    },
+    {
+      "name": "Trabajo en equipo",
+      "category": "Personal",
+      "years": 0,
+      "usedIn": null,
+      "icon": "team",
+      "example": "ParkIT la programamos entre seis sobre el mismo código. Aureon Mobility, a medias con un compañero.",
+      "translations": {
+        "en": {
+          "name": "Teamwork",
+          "example": "Six of us built ParkIT on the same codebase. Aureon Mobility was split with a classmate."
+        },
+        "fr": {
+          "name": "Travail en équipe",
+          "example": "Nous étions six à programmer ParkIT sur le même code. Aureon Mobility, à deux avec un camarade."
+        },
+        "de": {
+          "name": "Teamarbeit",
+          "example": "ParkIT haben wir zu sechst am selben Code gebaut, Aureon Mobility zu zweit mit einem Kommilitonen."
+        }
+      }
+    },
+    {
+      "name": "Liderazgo",
+      "category": "Personal",
+      "years": 0,
+      "usedIn": null,
+      "icon": "leadership",
+      "example": "El TFG lo llevé yo de principio a fin: el contrato, la aplicación y la documentación.",
+      "translations": {
+        "en": {
+          "name": "Leadership",
+          "example": "I ran my final project from start to finish: the contract, the app and the documentation."
+        },
+        "fr": {
+          "name": "Leadership",
+          "example": "J’ai mené mon projet de fin d’études du début à la fin : le contrat, l’application et la documentation."
+        },
+        "de": {
+          "name": "Führung",
+          "example": "Meine Abschlussarbeit habe ich von Anfang bis Ende verantwortet: Vertrag, App und Dokumentation."
+        }
+      }
+    },
+    {
+      "name": "Curiosidad",
+      "category": "Personal",
+      "years": 0,
+      "usedIn": null,
+      "icon": "curiosity",
+      "example": "Blockchain para el TFG, vídeo con IA para el canal y, lo siguiente, ciberseguridad.",
+      "translations": {
+        "en": {
+          "name": "Curiosity",
+          "example": "Blockchain for my final project, AI video editing for the channel and, next, cybersecurity."
+        },
+        "fr": {
+          "name": "Curiosité",
+          "example": "La blockchain pour mon projet de fin d’études, le montage avec l’IA pour la chaîne et, ensuite, la cybersécurité."
+        },
+        "de": {
+          "name": "Neugier",
+          "example": "Blockchain für die Abschlussarbeit, Videoschnitt mit KI für den Kanal und als Nächstes Cybersicherheit."
+        }
+      }
+    },
+    {
+      "name": "Alegría",
+      "category": "Personal",
+      "years": 0,
+      "usedIn": null,
+      "icon": "joy",
+      "example": "Se ve en los vlogs que grabo con Ada, también cuando el plan sale mal.",
+      "translations": {
+        "en": {
+          "name": "Cheerfulness",
+          "example": "You can see it in the vlogs I film with Ada, even when the plan goes wrong."
+        },
+        "fr": {
+          "name": "Bonne humeur",
+          "example": "Elle se voit dans les vlogs que je filme avec Ada, même quand le plan tourne mal."
+        },
+        "de": {
+          "name": "Gute Laune",
+          "example": "Man sieht sie in den Vlogs, die ich mit Ada drehe, auch wenn der Plan schiefgeht."
+        }
+      }
+    },
+    {
+      "name": "Tranquilidad",
+      "category": "Personal",
+      "years": 0,
+      "usedIn": null,
+      "icon": "calm",
+      "example": "En icaria TDM me ha tocado buscar por qué fallaba un proceso y arreglarlo.",
+      "translations": {
+        "en": {
+          "name": "Calm",
+          "example": "At icaria TDM I have had to find out why a process was failing and fix it."
+        },
+        "fr": {
+          "name": "Calme",
+          "example": "Sur icaria TDM, j’ai dû chercher pourquoi un processus échouait et le corriger."
+        },
+        "de": {
+          "name": "Gelassenheit",
+          "example": "Bei icaria TDM musste ich herausfinden, warum ein Prozess fehlschlug, und ihn reparieren."
+        }
+      }
+    }
+  ],
+  "education": [
+    {
+      "title": "Ingeniería de Software",
+      "institution": "Universidad Complutense de Madrid, Facultad de Informática",
+      "kind": "degree",
+      "startDate": "2021-09-01",
+      "endDate": "2026-06-01",
+      "url": null,
+      "translations": {
+        "en": {
+          "title": "Software Engineering",
+          "description": "Final project: NapTx, a semi-offline payment system on Ethereum."
+        },
+        "fr": {
+          "title": "Génie logiciel",
+          "description": "Projet de fin d’études : NapTx, un système de paiement semi-hors ligne sur Ethereum."
+        },
+        "de": {
+          "title": "Softwaretechnik",
+          "description": "Abschlussarbeit: NapTx, ein teilweise offline arbeitendes Zahlungssystem auf Ethereum."
+        }
+      },
+      "description": "Trabajo de fin de grado: NapTx, un sistema de pagos semi-offline sobre Ethereum."
+    }
+  ]
+}

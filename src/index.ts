@@ -1,37 +1,25 @@
 import 'reflect-metadata';
 import app from './app';
 import { AppDataSource } from './config/database';
-
-const PORT = process.env.PORT || 3000;
+import { env } from './config/env';
 
 const startServer = async (): Promise<void> => {
-  try {
-    console.log('Connecting to BBDD');
-    await AppDataSource.initialize();
-    console.log('Database connected succesfully');
+  await AppDataSource.initialize();
+  const server = app.listen(env.port, () => {
+    console.log(`Lifetime CV API: http://localhost:${env.port} (${env.nodeEnv})`);
+    console.log(`Docs: http://localhost:${env.port}/api-docs`);
+  });
 
-    app.listen(PORT, () => {
-      console.log('Server is running');
-      console.log(`URL: http://localhost:${PORT}`);
-      console.log(`Health check: http://localhost:${PORT}/health`);
-      console.log(`Environment: ${process.env.NODE_ENV || 'development'}`);
+  const shutdown = (): void => {
+    server.close(() => {
+      AppDataSource.destroy().finally(() => process.exit(0));
     });
-  } catch (error) {
-    console.error('Error starting server: ', error);
-    process.exit(1);
-  }
+  };
+  process.on('SIGTERM', shutdown);
+  process.on('SIGINT', shutdown);
 };
 
-startServer();
-
-process.on('SIGTERM', async () => {
-  console.log('\n ⚠️  SIGTERM received, closing server gracefully...');
-  await AppDataSource.destroy();
-  process.exit(0);
-});
-
-process.on('SIGINT', async () => {
-  console.log('\n ⚠️  SIGINT received, closing server gracefully...');
-  await AppDataSource.destroy();
-  process.exit(0);
+startServer().catch((error) => {
+  console.error('Error starting server:', error);
+  process.exit(1);
 });

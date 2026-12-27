@@ -1,37 +1,41 @@
-import { Entity, PrimaryGeneratedColumn, Column, CreateDateColumn, UpdateDateColumn } from 'typeorm';
+import { Column, Entity } from 'typeorm';
+import { BaseContent, Translations } from './base.entity';
+
+export const PROJECT_KINDS = ['work', 'personal', 'university'] as const;
 
 @Entity('projects')
-export class Project {
-  @PrimaryGeneratedColumn()
-  id!: number;
-
+export class Project extends BaseContent {
   @Column()
   name!: string;
+
+  @Column({ default: 'personal' })
+  kind!: string;
 
   @Column({ type: 'text' })
   description!: string;
 
+  @Column({ type: 'text', nullable: true })
+  fullDescription!: string | null;
+
   @Column({ type: 'simple-array' })
   technologies!: string[];
 
-  @Column({ nullable: true })
-  demoUrl!: string;
+  @Column({ type: 'varchar', nullable: true })
+  demoUrl!: string | null;
 
-  @Column({ nullable: true })
-  githubUrl!: string;
+  @Column({ type: 'varchar', nullable: true })
+  githubUrl!: string | null;
 
   @Column({ type: 'simple-json', nullable: true })
-  imageUrls!: string[];
+  imageUrls!: string[] | null;
 
   @Column({ default: false })
   featured!: boolean;
 
-  @Column({ default: 0 })
-  order!: number;
+  // Los borradores (published = false) solo se ven en el panel
+  @Column({ default: true })
+  published!: boolean;
 
-  @CreateDateColumn()
-  createdAt!: Date;
-
-  @UpdateDateColumn()
-  updatedAt!: Date;
+  @Column({ type: 'simple-json', nullable: true })
+  translations!: Translations | null;
 }

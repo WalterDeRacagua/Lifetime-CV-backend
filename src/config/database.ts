@@ -1,19 +1,17 @@
-import { DataSource } from 'typeorm'; //BBDD connection
-import dotenv from 'dotenv'; //Reeds .env vars
 import path from 'path';
+import { DataSource } from 'typeorm';
+import { env } from './env';
 
-dotenv.config();
-
+/** Única conexión del proyecto: la usan la aplicación, el CLI de TypeORM y los seeds. */
 export const AppDataSource = new DataSource({
   type: 'postgres',
-  host: process.env.DB_HOST || 'localhost',
-  port: parseInt(process.env.DB_PORT || '5432'),
-  username: process.env.DB_USER || 'postgres',
-  password: process.env.DB_PASSWORD || 'postgres',
-  database: process.env.DB_NAME || 'lifetime_cv',
-  synchronize: process.env.TYPEORM_SYNCHRONIZE === 'true',
-  logging: process.env.TYPEORM_LOGGING === 'true',
+  host: env.db.host,
+  port: env.db.port,
+  username: env.db.user,
+  password: env.db.password,
+  database: env.db.name,
+  synchronize: false,
+  logging: env.db.logging,
   entities: [path.join(__dirname, '../entities/**/*.{ts,js}')],
   migrations: [path.join(__dirname, '../migrations/**/*.{ts,js}')],
-  subscribers: [],
 });

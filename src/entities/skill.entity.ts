@@ -1,28 +1,37 @@
-import { Entity, PrimaryGeneratedColumn, Column, CreateDateColumn, UpdateDateColumn } from 'typeorm';
+import { Column, Entity } from 'typeorm';
+import { BaseContent, Translations } from './base.entity';
+
+export const SKILL_CATEGORIES = ['Frontend', 'Backend', 'Database', 'DevOps', 'AI', 'Personal'] as const;
 
 @Entity('skills')
-export class Skill {
-  @PrimaryGeneratedColumn()
-  id!: number;
-
+export class Skill extends BaseContent {
   @Column()
   name!: string;
 
   @Column()
   category!: string;
 
+  // De 0 a 5. En la categoría Personal no se muestra
   @Column({ default: 0 })
-  level!: 0;
-
-  @Column({ nullable: true })
-  iconUrl!: string;
+  level!: number;
 
   @Column({ default: 0 })
-  order!: number;
+  years!: number;
 
-  @CreateDateColumn()
-  createdAt!: Date;
+  // Dónde se ha usado: «Universidad, Digital55»
+  @Column({ type: 'varchar', nullable: true })
+  usedIn!: string | null;
 
-  @UpdateDateColumn()
-  updatedAt!: Date;
+  // Solo en la categoría Personal: nombre del dibujo de la tarjeta y frase que lo demuestra
+  @Column({ type: 'varchar', nullable: true })
+  icon!: string | null;
+
+  @Column({ type: 'text', nullable: true })
+  example!: string | null;
+
+  @Column({ type: 'varchar', nullable: true })
+  iconUrl!: string | null;
+
+  @Column({ type: 'simple-json', nullable: true })
+  translations!: Translations | null;
 }

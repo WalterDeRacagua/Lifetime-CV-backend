@@ -1,83 +1,23 @@
-import { Request, Response, NextFunction } from 'express';
+import { Request, RequestHandler, Response } from 'express';
+import { CrudController, parseId } from './crud.controller';
+import { Project } from '../entities/project.entity';
 import { ProjectService } from '../services/project.service';
+import { asyncHandler } from '../utils/async-handler';
+import { notFound } from '../utils/http-error';
 
-export class ProjectController {
-  private projectService: ProjectService;
-
-  constructor() {
-    this.projectService = new ProjectService();
+export class ProjectController extends CrudController<Project> {
+  constructor(private readonly projects = new ProjectService()) {
+    super(projects);
   }
 
-  getAll = async (_request: Request, response: Response, next: NextFunction): Promise<void> => {
-    try {
-      const projects = await this.projectService.findAll();
-      response.status(200).json({
-        status: 'success',
-        data: projects,
-      });
-    } catch (error) {
-      next(error);
-    }
-  };
+  getPublished: RequestHandler = asyncHandler(async (_request: Request, response: Response) => {
+    response.json({ status: 'success', data: await this.projects.findPublished() });
+  });
 
-  getFeatured = async (_request: Request, response: Response, next: NextFunction): Promise<void> => {
-    try {
-      const featuredProjects = await this.projectService.findFeatured();
-      response.status(200).json({
-        status: 'success',
-        data: featuredProjects,
-      });
-    } catch (error) {
-      next(error);
-    }
-  };
-
-  getOne = async (request: Request, response: Response, next: NextFunction): Promise<void> => {
-    try {
-      const id = parseInt(request.params['id'] ?? '0');
-
-      const project = await this.projectService.findOne(id);
-      response.status(200).json({
-        status: 'success',
-        data: project,
-      });
-    } catch (error) {
-      next(error);
-    }
-  };
-
-  create = async (request: Request, response: Response, next: NextFunction): Promise<void> => {
-    try {
-      const project = await this.projectService.create(request.body);
-      response.status(201).json({
-        status: 'success',
-        data: project,
-      });
-    } catch (error) {
-      next(error);
-    }
-  };
-
-  update = async (request: Request, response: Response, next: NextFunction): Promise<void> => {
-    try {
-      const id = parseInt(request.params['id'] ?? '0');
-      const project = await this.projectService.update(id, request.body);
-      response.status(200).json({
-        status: 'success',
-        data: project,
-      });
-    } catch (error) {
-      next(error);
-    }
-  };
-
-  delete = async (request: Request, response: Response, next: NextFunction): Promise<void> => {
-    try {
-      const id = parseInt(request.params['id'] ?? '0');
-      await this.projectService.delete(id);
-      response.status(204).send();
-    } catch (error) {
-      next(error);
-    }
-  };
+  /** Un borrador responde lo mismo que un proyecto inexistente. */
+  getPublishedOne: RequestHandler = asyncHandler(async (request: Request, response: Response) => {
+    const project = await this.projects.findOne(parseId(request));
+    if (!project.published) throw notFound('Project');
+    response.json({ status: 'success', data: project });
+  });
 }

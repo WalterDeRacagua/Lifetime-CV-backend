@@ -1,39 +1,30 @@
-import { Entity, PrimaryGeneratedColumn, Column, CreateDateColumn, UpdateDateColumn } from 'typeorm';
-@Entity('experiences')
-export class Experience {
-  // Con las exclamaciones estamos diciendo a Typescript que se fie de nosotros, que TypeORM asignará un valor a esta propiedad.
-  @PrimaryGeneratedColumn()
-  id!: number;
+import { Column, Entity } from 'typeorm';
+import { BaseContent, Translations } from './base.entity';
 
-  @Column({ unique: false })
+@Entity('experiences')
+export class Experience extends BaseContent {
+  @Column()
   company!: string;
 
   @Column()
   position!: string;
 
-  //Le ponemos text para que no haya un límite de 255 caracteres que tiene varchar
+  // text en lugar de varchar para no limitar la longitud
   @Column({ type: 'text' })
   description!: string;
 
-  @Column({ nullable: true })
-  location!: string;
+  @Column({ type: 'varchar', nullable: true })
+  location!: string | null;
 
   @Column({ type: 'date' })
-  startDate!: Date;
+  startDate!: string;
 
   @Column({ type: 'date', nullable: true })
-  endDate!: Date;
+  endDate!: string | null;
 
   @Column({ default: false })
   isCurrent!: boolean;
 
-  @Column({ default: 0 })
-  order!: number;
-
-  // Si no me equivoco typeORM añade esta entrada automáticamente.
-  @CreateDateColumn()
-  createdAt!: Date;
-
-  @UpdateDateColumn()
-  updatedAt!: Date;
+  @Column({ type: 'simple-json', nullable: true })
+  translations!: Translations | null;
 }

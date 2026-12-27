@@ -3,7 +3,7 @@ module.exports = {
   root: true,
   parser: '@typescript-eslint/parser',
   parserOptions: {
-    project: 'tsconfig.json',
+    project: 'tsconfig.eslint.json',
     tsconfigRootDir: __dirname,
     ecmaVersion: 2022,
     sourceType: 'module',
@@ -45,53 +45,6 @@ module.exports = {
           ['parent', 'sibling', 'index'],
           'type',
         ],
-        pathGroups: [
-          {
-            pattern: '@config/**',
-            group: 'internal',
-            position: 'after',
-          },
-          {
-            pattern: '@entities/**',
-            group: 'internal',
-            position: 'after',
-          },
-          {
-            pattern: '@services/**',
-            group: 'internal',
-            position: 'after',
-          },
-          {
-            pattern: '@controllers/**',
-            group: 'internal',
-            position: 'after',
-          },
-          {
-            pattern: '@middlewares/**',
-            group: 'internal',
-            position: 'after',
-          },
-          {
-            pattern: '@routes/**',
-            group: 'internal',
-            position: 'after',
-          },
-          {
-            pattern: '@utils/**',
-            group: 'internal',
-            position: 'after',
-          },
-          {
-            pattern: '@validators/**',
-            group: 'internal',
-            position: 'after',
-          },
-          {
-            pattern: '@types/**',
-            group: 'internal',
-            position: 'after',
-          },
-        ],
         pathGroupsExcludedImportTypes: ['builtin'],
         'newlines-between': 'never',
         alphabetize: {
@@ -106,13 +59,9 @@ module.exports = {
   },
   settings: {
     'import/resolver': {
-      typescript: {
-        alwaysTryTypes: true,
-        project: './tsconfig.json',
-      },
       node: {
         moduleDirectory: ['node_modules', 'src/'],
-        extensions: ['.ts', '.js', '.json'],
+        extensions: ['.ts', '.js', '.json', '.d.ts'],
       },
     },
   },
